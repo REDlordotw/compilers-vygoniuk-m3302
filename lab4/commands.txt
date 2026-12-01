@@ -1,0 +1,10 @@
+# Команды сборки и запуска для лабораторной работы №4
+
+## Задача A. Этап 1 (Упаковка)
+g++ -Wall -Wextra task_a/packing.cpp -o task_a/packing && ./task_a/packing
+
+## Задача A. Этап 2 (AoS vs SoA)
+g++ -O3 task_a/aos_soa.cpp -o task_a/aos_soa && ./task_a/aos_soa
+
+## Задача B. Этап 1 (False Sharing)
+g++ -O3 task_b/false_sharing.cpp -o task_b/false_sharing && ./task_b/false_sharing
